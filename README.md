@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mohitguptaaiml/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/mohitguptaaiml/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/mohitguptaaiml/Leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/mohitguptaaiml/Leetcode/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/mohitguptaaiml/Leetcode/tree/master/0707-design-linked-list) |
