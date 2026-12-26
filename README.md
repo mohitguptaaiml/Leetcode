@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/mohitguptaaiml/Leetcode/tree/master/0179-largest-number) |
 | [0224-basic-calculator](https://github.com/mohitguptaaiml/Leetcode/tree/master/0224-basic-calculator) |
 | [0389-find-the-difference](https://github.com/mohitguptaaiml/Leetcode/tree/master/0389-find-the-difference) |
+| [1844-replace-all-digits-with-characters](https://github.com/mohitguptaaiml/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/mohitguptaaiml/Leetcode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2000-reverse-prefix-of-word](https://github.com/mohitguptaaiml/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [3174-clear-digits](https://github.com/mohitguptaaiml/Leetcode/tree/master/3174-clear-digits) |
