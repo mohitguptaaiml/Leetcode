@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohitguptaaiml/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2652-sum-multiples](https://github.com/mohitguptaaiml/Leetcode/tree/master/2652-sum-multiples) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/mohitguptaaiml/Leetcode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3360-stone-removal-game](https://github.com/mohitguptaaiml/Leetcode/tree/master/3360-stone-removal-game) |
 | [3894-traffic-signal-color](https://github.com/mohitguptaaiml/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/mohitguptaaiml/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mohitguptaaiml/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3174-clear-digits](https://github.com/mohitguptaaiml/Leetcode/tree/master/3174-clear-digits) |
+| [3360-stone-removal-game](https://github.com/mohitguptaaiml/Leetcode/tree/master/3360-stone-removal-game) |
 | [3894-traffic-signal-color](https://github.com/mohitguptaaiml/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
