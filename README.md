@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mohitguptaaiml/Leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/mohitguptaaiml/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mohitguptaaiml/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/mohitguptaaiml/Leetcode/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/mohitguptaaiml/Leetcode/tree/master/0179-largest-number) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mohitguptaaiml/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mohitguptaaiml/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/mohitguptaaiml/Leetcode/tree/master/0075-sort-colors) |
 | [2000-reverse-prefix-of-word](https://github.com/mohitguptaaiml/Leetcode/tree/master/2000-reverse-prefix-of-word) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mohitguptaaiml/Leetcode/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/mohitguptaaiml/Leetcode/tree/master/0179-largest-number) |
 ## Queue
 |  |
